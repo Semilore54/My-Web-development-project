@@ -1,0 +1,126 @@
+body {
+    Background: #f4f6f9;
+    height: fit-content;
+    font-family: sans-serif;
+}
+
+div {
+    font-weight: bold;
+    text-align: center;
+    border-radius: 90px;
+    width: 750px;
+    justify-content: center;
+    margin-top: 30px;
+    margin-bottom: 90px;
+    margin-left: 250px;
+    padding: 25px;
+    height: 16.5px;
+}
+
+
+label {
+    display: flex;
+    font-weight: 600;
+    font-size: 19px;
+    margin-right: 523px;
+    font-style: serif;
+    color: #1f4e6d;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 13px;
+    margin-bottom: 30px;
+    margin-left: 0;
+    border: none;
+    border-radius: 8px;
+    color: #333333;
+    font-size: 16px;
+}
+
+input:focus {
+    box-shadow: 0 0 2px #1f4e6d;
+    color: #1f4e6d;
+}
+
+#pass {
+    margin-right: 550px;
+}
+
+#n {
+    margin-right: 538px;
+}
+
+h1 {
+    font-weight: bolder;
+    font-size: 45px;
+    color: #1f4e6d;
+}
+
+button {
+    width: 45%;
+    border-radius: 10px;
+    padding: 6px;
+    color: white;
+    border: 70%;
+    font-size: larger;
+    font-weight: bold;
+    margin: 0 3px;
+    background-color: #1f4e6d;
+}
+
+button:hover {
+    box-shadow: 0 0 12px #1f4e6d;
+
+}
+
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    padding: 6px;
+    margin-bottom: 3px;
+    background: #f2f2f2;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+li.done {
+    text-decoration: line-through;
+    color: gray;
+    background: #e0e0e0;
+}
+
+/* Buttons */
+li button {
+    margin-left: 10px;
+    border: none;
+    cursor: pointer;
+    padding: 5px 8px;
+    border-radius: 4px;
+}
+
+.done-btn {
+    background: #4caf50;
+    color: white;
+}
+
+#o {
+    margin-top: -49px;
+}
+
+#th {
+    margin-right: 10px;
+    margin-top: 36px;
+}
+
+#k{
+    margin-left: 50px;
+}
